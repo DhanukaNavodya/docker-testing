@@ -1,0 +1,10 @@
+version: '3.8'
+services:
+  hr_service:
+    build: .
+    container_name: hr_service
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
